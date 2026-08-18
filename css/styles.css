@@ -115,3 +115,12 @@ mark.hl{padding:0 3px;color:inherit;background:linear-gradient(transparent 45%,v
 .outcomes-grid h2{margin:14px 0 0;font-size:clamp(24px,2.6vw,38px);letter-spacing:-.03em;line-height:1.08}
 .oc--red{--oc:#c04a3a}.oc--blue{--oc:#356b91}.oc--green{--oc:#4f6f49}.oc--rose{--oc:#a03b58}
 @media(max-width:900px){.outcomes-grid{grid-template-columns:1fr}.callout{padding:22px 22px}}
+
+/* Ambient landing video: trees in breeze, washed into the paper palette beneath the card gallery */
+.ambient-video{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.ambient-video video{width:100%;height:100%;object-fit:cover;filter:sepia(.3) saturate(.72) brightness(1.07) contrast(.92);opacity:.62}
+.ambient-video:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 65% 48%,rgba(243,234,217,.08),rgba(243,234,217,.6) 82%),linear-gradient(180deg,rgba(243,234,217,.85) 0%,rgba(243,234,217,.18) 28%,rgba(243,234,217,.18) 72%,rgba(243,234,217,.85) 100%)}
+.ambient-video.is-paused video{opacity:.4}
+#glCanvas,.fallback-gallery{z-index:1}
+@media(prefers-reduced-motion:reduce){.ambient-video video{opacity:.28}}
+.project-meta__text{display:inline-block;background:rgba(243,234,217,.86);border-radius:12px;padding:8px 12px 10px;backdrop-filter:blur(3px)}
